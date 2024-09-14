@@ -4,6 +4,6 @@ zip creation and management shouldn't be that hard and that's why this package e
 
 ## Main Pages
 
-- [ZipFolder]()
+- [ZipFolder](https://github.com/SimplePythonCoder/zipmanager/wiki/ZipFolder)
 - [Functions]()
 - [Errors]()
