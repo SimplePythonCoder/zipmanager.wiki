@@ -26,6 +26,6 @@ Useful for storage and API calls.
 #### 7. get_bytes(self)
 Returns the raw bytes of the zip.
 
-#### 8. ave(self, path_with_name='./temp.zip')
+#### 8. save(self, path_with_name='./temp.zip')
 Saves the zip as a file with given path.
 
