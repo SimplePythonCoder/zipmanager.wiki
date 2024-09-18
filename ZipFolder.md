@@ -14,6 +14,6 @@ Entering a string of an existing zip file path will load the zip and all files i
 Loading the raw zip file bytes will load the bytes into a zip.
 #### 4. Base64 string  
 Useful for passing the bytes around in API calls as text.  
-This way will allow you to convert a zip into a base 64 with the [get_b64]() function, and then load it in another place or save it to a file.
+This way will allow you to convert a zip into a base 64 with the [get_b64](https://github.com/SimplePythonCoder/zipmanager/wiki/Functions#6-get_b64self) function, and then load it in another place or save it to a file.
 #### 5. Empty dictionary
-you can use an empty dictionary to create an empty zip and then add files with the [add_files]() function
+you can use an empty dictionary to create an empty zip and then add files with the [add_files](https://github.com/SimplePythonCoder/zipmanager/wiki/Functions#3-add_filesself-data) function
