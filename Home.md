@@ -20,7 +20,7 @@ from zipmanager import ZipFolder
 
 z = ZipFolder({'file_name.file_extension': b'file_data'})
 ```
-file_data should be bytes, but zipmanager has a list of [supported extensions]() for simpler use.\
+file_data should be bytes, but zipmanager has a list of [supported extensions](https://github.com/SimplePythonCoder/zipmanager/wiki/Supported-extensions) for simpler use.\
 for example:
 ```python
 z = ZipFolder({'file_name.txt': 'file_data'})
