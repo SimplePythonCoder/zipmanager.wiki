@@ -41,7 +41,7 @@ this will always return an str type of the data.
     ```python 
     z = ZipFolder('zip_path') 
     ```
-- format is supported for size, file number and more (more about formats [here]())
+- format is supported for size, file number and more (more about formats [here](https://github.com/SimplePythonCoder/zipmanager/wiki/Format))
 
 # Support in the future
 zipmanager will continue to add support for more extensions, fixes and improvements for simpler and easier usage.\
